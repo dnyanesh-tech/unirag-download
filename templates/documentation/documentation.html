@@ -1,0 +1,374 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Documentation - UniRAG{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <h1>UniRAG Documentation</h1>
+        <p>
+            Technical guidance to understand, configure
+            and work with the UniRAG document intelligence platform.
+        </p>
+    </div>
+</section>
+
+
+<section class="section">
+    <div class="container">
+
+        <div class="docs-layout">
+
+            <!-- DOCUMENTATION SIDEBAR -->
+            <aside class="docs-sidebar">
+                <h3>On this page</h3>
+
+                <a href="#introduction">Introduction</a>
+                <a href="#architecture">System Architecture</a>
+                <a href="#requirements">Requirements</a>
+                <a href="#technology">Technology Stack</a>
+                <a href="#setup">Environment Setup</a>
+                <a href="#ollama">Ollama Configuration</a>
+                <a href="#workflow">RAG Workflow</a>
+                <a href="#usage">Application Usage</a>
+                <a href="#troubleshooting">Troubleshooting</a>
+            </aside>
+
+
+            <!-- DOCUMENTATION CONTENT -->
+            <div class="docs-content">
+
+                <!-- INTRODUCTION -->
+                <section class="docs-section" id="introduction">
+                    <h2>1. Introduction</h2>
+
+                    <p>
+                        UniRAG is a Python-based document
+                        question-answering application that
+                        uses Retrieval-Augmented Generation (RAG).
+                    </p>
+
+                    <p>
+                        It allows users to upload documents,
+                        retrieve relevant information and
+                        interact with document content using
+                        natural language queries.
+                    </p>
+
+                    <div class="docs-note">
+                        <strong>Purpose:</strong>
+                        Reduce the effort required to locate
+                        specific information in lengthy documents.
+                    </div>
+                </section>
+
+
+                <!-- ARCHITECTURE -->
+                <section class="docs-section" id="architecture">
+                    <h2>2. System Architecture</h2>
+
+                    <p>
+                        UniRAG combines a web application backend,
+                        document processing components, embedding
+                        generation and a language model runtime.
+                    </p>
+
+                    <div class="architecture-flow">
+                        <div>Document Upload</div>
+                        <i class="fa-solid fa-arrow-down"></i>
+
+                        <div>Text Extraction & Processing</div>
+                        <i class="fa-solid fa-arrow-down"></i>
+
+                        <div>Embedding Generation</div>
+                        <i class="fa-solid fa-arrow-down"></i>
+
+                        <div>Semantic Retrieval</div>
+                        <i class="fa-solid fa-arrow-down"></i>
+
+                        <div>Context-Based Answer Generation</div>
+                    </div>
+
+                    <p>
+                        Retrieved document information is used
+                        as context for the language model when
+                        generating an answer.
+                    </p>
+                </section>
+
+
+                <!-- REQUIREMENTS -->
+                <section class="docs-section" id="requirements">
+                    <h2>3. System Requirements</h2>
+
+                    <p>
+                        The development environment requires
+                        the following software components:
+                    </p>
+
+                    <ul>
+                        <li>Python environment.</li>
+                        <li>Django web framework.</li>
+                        <li>Sentence Transformers library.</li>
+                        <li>BAAI/bge-m3 embedding model.</li>
+                        <li>Ollama for local language model serving.</li>
+                    </ul>
+
+                    <div class="docs-note">
+                        <strong>Note:</strong>
+                        Exact hardware, memory, storage and
+                        operating-system requirements depend
+                        on the selected language model and
+                        application configuration.
+                    </div>
+                </section>
+
+
+                <!-- TECHNOLOGY -->
+                <section class="docs-section" id="technology">
+                    <h2>4. Technology Stack</h2>
+
+                    <div class="docs-table-wrapper">
+                        <table class="docs-table">
+                            <thead>
+                                <tr>
+                                    <th>Technology</th>
+                                    <th>Category</th>
+                                    <th>Purpose</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Python</td>
+                                    <td>Programming Language</td>
+                                    <td>Backend and processing logic</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Django</td>
+                                    <td>Web Framework</td>
+                                    <td>Application backend</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Sentence Transformers</td>
+                                    <td>Python Library</td>
+                                    <td>Embedding generation</td>
+                                </tr>
+
+                                <tr>
+                                    <td>BAAI/bge-m3</td>
+                                    <td>Embedding Model</td>
+                                    <td>Text vector representations</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Ollama</td>
+                                    <td>Local Model Runtime</td>
+                                    <td>Language model serving</td>
+                                </tr>
+
+                                <tr>
+                                    <td>RAG</td>
+                                    <td>AI Architecture</td>
+                                    <td>Retrieval and answer generation</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+
+                <!-- SETUP -->
+                <section class="docs-section" id="setup">
+                    <h2>5. Environment Setup</h2>
+
+                    <p>
+                        Follow these general steps to prepare
+                        a Python development environment.
+                    </p>
+
+                    <h3>Step 1: Create a virtual environment</h3>
+
+                    <p>
+                        A virtual environment keeps project
+                        dependencies isolated.
+                    </p>
+
+                    <pre class="docs-code"><code>python -m venv .venv</code></pre>
+
+                    <h3>Step 2: Activate the environment on Windows</h3>
+
+                    <pre class="docs-code"><code>.venv\Scripts\activate</code></pre>
+
+                    <h3>Step 3: Install project dependencies</h3>
+
+                    <p>
+                        Install the dependencies specified
+                        by the project's dependency file,
+                        if one is provided.
+                    </p>
+
+                    <pre class="docs-code"><code>pip install -r requirements.txt</code></pre>
+
+                    <h3>Step 4: Start the Django application</h3>
+
+                    <pre class="docs-code"><code>python manage.py runserver</code></pre>
+
+                    <p>
+                        When the development server starts
+                        successfully, open the local address
+                        shown in the terminal.
+                    </p>
+                </section>
+
+
+                <!-- OLLAMA -->
+                <section class="docs-section" id="ollama">
+                    <h2>6. Ollama Configuration</h2>
+
+                    <p>
+                        UniRAG uses Ollama as its local
+                        language model runtime.
+                    </p>
+
+                    <p>
+                        Ensure Ollama is installed and the
+                        language model required by your
+                        application is available locally.
+                    </p>
+
+                    <h3>Start the Ollama service</h3>
+
+                    <pre class="docs-code"><code>ollama serve</code></pre>
+
+                    <p>
+                        The application must be configured
+                        to communicate with the Ollama service
+                        and use an available language model.
+                    </p>
+
+                    <div class="docs-note">
+                        <strong>Important:</strong>
+                        The exact model name and configuration
+                        depend on the model selected in your
+                        UniRAG project.
+                    </div>
+                </section>
+
+
+                <!-- WORKFLOW -->
+                <section class="docs-section" id="workflow">
+                    <h2>7. Retrieval-Augmented Generation Workflow</h2>
+
+                    <h3>Document Processing</h3>
+                    <p>
+                        The uploaded document passes through
+                        text extraction and preprocessing.
+                        The extracted content is divided
+                        into smaller chunks.
+                    </p>
+
+                    <h3>Embedding Generation</h3>
+                    <p>
+                        Sentence Transformers with BAAI/bge-m3
+                        converts text into numerical
+                        vector representations.
+                    </p>
+
+                    <h3>Information Retrieval</h3>
+                    <p>
+                        The user's question is represented
+                        as an embedding and used to identify
+                        relevant document information.
+                    </p>
+
+                    <h3>Answer Generation</h3>
+                    <p>
+                        Retrieved context is provided to
+                        the language model, which generates
+                        a response based on the supplied
+                        document information.
+                    </p>
+                </section>
+
+
+                <!-- USAGE -->
+                <section class="docs-section" id="usage">
+                    <h2>8. Application Usage</h2>
+
+                    <ol>
+                        <li>Open the UniRAG application.</li>
+                        <li>Navigate to the document workspace.</li>
+                        <li>Upload a supported document.</li>
+                        <li>Allow the application to process the document.</li>
+                        <li>Enter a question related to its content.</li>
+                        <li>Review the generated response.</li>
+                    </ol>
+
+                    <div class="docs-note">
+                        <strong>Tip:</strong>
+                        Ask clear and specific questions
+                        to make it easier to retrieve
+                        relevant document information.
+                    </div>
+                </section>
+
+
+                <!-- TROUBLESHOOTING -->
+                <section class="docs-section" id="troubleshooting">
+                    <h2>9. Troubleshooting</h2>
+
+                    <h3>Embedding model loading error</h3>
+                    <p>
+                        Check the model availability,
+                        internet connectivity during initial
+                        download and installed Python dependencies.
+                    </p>
+
+                    <h3>Ollama connection error</h3>
+                    <p>
+                        Verify that the Ollama service is
+                        running and the application is
+                        configured with the correct service address.
+                    </p>
+
+                    <h3>Document processing failure</h3>
+                    <p>
+                        Check the uploaded document,
+                        text extraction logs and backend
+                        terminal output to identify the cause.
+                    </p>
+
+                    <h3>Django server error</h3>
+                    <p>
+                        Review the terminal traceback,
+                        application settings and installed
+                        project dependencies.
+                    </p>
+                </section>
+
+
+                <!-- FINAL NOTE -->
+                <div class="info-strip">
+                    <p>
+                        <strong>Documentation:</strong>
+                        This guide describes the UniRAG
+                        architecture and general development
+                        workflow. Exact configuration details
+                        should be verified against the
+                        corresponding project setup.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,174 @@
+{% extends 'base.html' %}
+
+{% block title %}Downloads - UniRAG{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <h1>Download UniRAG</h1>
+        <p>
+            Get ready to explore intelligent document understanding
+            with UniRAG. Find platform availability and release information.
+        </p>
+    </div>
+</section>
+
+
+<!-- DOWNLOAD SECTION -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Choose Your Platform</h2>
+            <p>
+                UniRAG distribution packages are planned for
+                the following operating systems.
+            </p>
+        </div>
+
+        <div class="download-grid">
+
+
+            <!-- WINDOWS -->
+            <div class="download-card">
+                <div class="download-platform-icon">
+                    <i class="fa-brands fa-windows"></i>
+                </div>
+
+                <h3>Windows</h3>
+
+                <p>
+                    Download the UniRAG v1.0.0 release package
+                    for your system.
+                </p>
+
+                <a href="https://github.com/adityameshram-dev/uniRAG/releases/download/v1.0.0/UniRAG.zip"
+                    class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-download"></i>
+                    Download UniRAG
+                </a>
+
+                <span class="download-status">
+                    Version 1.0.0
+                </span>
+            </div>
+
+
+            <!-- LINUX -->
+            <div class="download-card">
+                <div class="download-platform-icon">
+                    <i class="fa-brands fa-linux"></i>
+                </div>
+
+                <h3>Linux</h3>
+
+                <p>
+                    Planned distribution for compatible
+                    Linux environments.
+                </p>
+
+                <span class="download-status">
+                    Coming Soon
+                </span>
+            </div>
+
+
+            <!-- MACOS -->
+            <div class="download-card">
+                <div class="download-platform-icon">
+                    <i class="fa-brands fa-apple"></i>
+                </div>
+
+                <h3>macOS</h3>
+
+                <p>
+                    Planned distribution for compatible
+                    macOS systems.
+                </p>
+
+                <span class="download-status">
+                    Coming Soon
+                </span>
+            </div>
+
+        </div>
+
+
+        <!-- INSTALLATION INFORMATION -->
+        <div class="download-information">
+
+            <h2>Installation Information</h2>
+
+            <p>
+                UniRAG is developed using Python and Django
+                with an AI-powered Retrieval-Augmented Generation
+                pipeline.
+            </p>
+
+            <p>
+                Installation instructions, system requirements
+                and setup procedures will be provided with
+                the respective release packages.
+            </p>
+
+            <div class="info-strip">
+                <p>
+                    <strong>Release Notice:</strong>
+                    Downloadable installer packages are not
+                    currently available. Please revisit this
+                    page for future release updates.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- TECHNOLOGY OVERVIEW -->
+        <div class="download-information">
+
+            <h2>Technologies Behind UniRAG</h2>
+
+            <div class="download-tech-grid">
+
+                <div class="download-tech-item">
+                    <i class="fa-brands fa-python"></i>
+                    <div>
+                        <h3>Python</h3>
+                        <p>Backend development and AI processing.</p>
+                    </div>
+                </div>
+
+                <div class="download-tech-item">
+                    <i class="fa-solid fa-server"></i>
+                    <div>
+                        <h3>Django</h3>
+                        <p>Web application framework.</p>
+                    </div>
+                </div>
+
+                <div class="download-tech-item">
+                    <i class="fa-solid fa-brain"></i>
+                    <div>
+                        <h3>Sentence Transformers</h3>
+                        <p>Text embeddings for semantic retrieval.</p>
+                    </div>
+                </div>
+
+                <div class="download-tech-item">
+                    <i class="fa-solid fa-microchip"></i>
+                    <div>
+                        <h3>Ollama</h3>
+                        <p>Local language model serving.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

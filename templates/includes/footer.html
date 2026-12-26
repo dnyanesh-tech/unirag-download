@@ -1,0 +1,40 @@
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <a href="{% url 'home' %}" class="brand footer-logo">
+                <span class="brand-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </span>
+                <span class="brand-name">UniRAG</span>
+            </a>
+
+            <p>
+                Intelligent document understanding powered by
+                Retrieval-Augmented Generation.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="{% url 'downloads' %}">Downloads</a>
+            <a href="{% url 'about' %}">About</a>
+            <a href="{% url 'features' %}">Features</a>
+            <a href="{% url 'documentation' %}">Documentation</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Technology</h4>
+            <a href="{% url 'features' %}">RAG Pipeline</a>
+            <a href="{% url 'features' %}">Semantic Search</a>
+            <a href="{% url 'features' %}">Local AI</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© {% now "Y" %} UniRAG. All rights reserved.</p>
+        <p>Built with Python and Django.</p>
+    </div>
+</footer>

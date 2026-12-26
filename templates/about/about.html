@@ -1,0 +1,224 @@
+
+{% extends 'base.html' %}
+
+{% block title %}About UniRAG - Intelligent Document Assistant{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <h1>About UniRAG</h1>
+        <p>
+            Transforming document information into accessible
+            knowledge through Retrieval-Augmented Generation.
+        </p>
+    </div>
+</section>
+
+
+<!-- ABOUT PROJECT -->
+<section class="section">
+    <div class="container content-block">
+
+        <h2>What is UniRAG?</h2>
+
+        <p>
+            UniRAG is an AI-powered document question-answering
+            platform developed using Python and Django.
+            It uses Retrieval-Augmented Generation (RAG) to
+            help users interact with their documents through
+            natural language questions.
+        </p>
+
+        <p>
+            Traditional language models generate responses
+            using their trained knowledge. UniRAG takes a
+            different approach by retrieving relevant information
+            from uploaded documents and providing that information
+            as context to a language model.
+        </p>
+
+        <p>
+            This approach helps users find relevant information
+            without manually searching through lengthy documents.
+        </p>
+
+
+        <!-- PROBLEM STATEMENT -->
+        <h2>Problem Statement</h2>
+
+        <p>
+            Large documents often contain valuable information
+            distributed across multiple pages and sections.
+            Finding a particular answer through manual reading
+            can be time-consuming and inefficient.
+        </p>
+
+        <p>
+            General-purpose AI models may also generate answers
+            without having access to the specific information
+            contained in a user's documents.
+        </p>
+
+        <p>
+            UniRAG addresses this challenge by combining
+            document-based information retrieval with
+            AI-generated responses.
+        </p>
+
+
+        <!-- OBJECTIVES -->
+        <h2>Project Objectives</h2>
+
+        <ul>
+            <li>Enable users to upload and process documents.</li>
+            <li>Extract and prepare document text for retrieval.</li>
+            <li>Generate embeddings for semantic representation.</li>
+            <li>Retrieve relevant information based on user queries.</li>
+            <li>Generate contextual answers using retrieved information.</li>
+            <li>Provide a unified interface for document interaction.</li>
+        </ul>
+
+
+        <!-- WORKING APPROACH -->
+        <h2>Our Approach</h2>
+
+        <p>
+            UniRAG follows a Retrieval-Augmented Generation
+            workflow that connects document processing,
+            semantic search and language model generation.
+        </p>
+
+        <div class="about-workflow">
+
+            <div class="about-workflow-item">
+                <span class="about-step">01</span>
+                <div>
+                    <h3>Document Upload</h3>
+                    <p>
+                        Users upload documents to the platform
+                        for further processing.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-workflow-item">
+                <span class="about-step">02</span>
+                <div>
+                    <h3>Text Extraction and Processing</h3>
+                    <p>
+                        Document content is extracted and
+                        divided into smaller text chunks.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-workflow-item">
+                <span class="about-step">03</span>
+                <div>
+                    <h3>Embedding Generation</h3>
+                    <p>
+                        Sentence Transformers converts text
+                        into numerical vector representations.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-workflow-item">
+                <span class="about-step">04</span>
+                <div>
+                    <h3>Semantic Retrieval</h3>
+                    <p>
+                        Relevant document content is retrieved
+                        according to the meaning of the query.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-workflow-item">
+                <span class="about-step">05</span>
+                <div>
+                    <h3>Answer Generation</h3>
+                    <p>
+                        Retrieved information is provided
+                        to a language model to generate
+                        contextual responses.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- TECHNOLOGY -->
+        <h2>Technology Foundation</h2>
+
+        <p>
+            UniRAG combines web development technologies
+            and AI components to implement its document
+            retrieval and question-answering workflow.
+        </p>
+
+        <ul>
+            <li>
+                <strong>Python:</strong>
+                Core programming language for backend
+                development and processing logic.
+            </li>
+
+            <li>
+                <strong>Django:</strong>
+                Python web framework used to build
+                and manage the application.
+            </li>
+
+            <li>
+                <strong>Sentence Transformers:</strong>
+                Library used for generating text embeddings.
+            </li>
+
+            <li>
+                <strong>BAAI/bge-m3:</strong>
+                Embedding model used to create vector
+                representations of text.
+            </li>
+
+            <li>
+                <strong>Ollama:</strong>
+                Local runtime used for serving language models.
+            </li>
+
+            <li>
+                <strong>Retrieval-Augmented Generation:</strong>
+                Approach that combines information retrieval
+                with language model response generation.
+            </li>
+        </ul>
+
+
+        <!-- VISION -->
+        <h2>Project Vision</h2>
+
+        <p>
+            The vision of UniRAG is to make document-based
+            information easier to access, search and understand.
+            By combining semantic retrieval with language
+            model capabilities, the project aims to provide
+            a more natural way of interacting with information
+            stored in documents.
+        </p>
+
+
+        <div class="info-strip">
+            <p>
+                <strong>UniRAG:</strong>
+                Your documents, connected with intelligent
+                information retrieval.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,1385 @@
+
+/* =========================================
+   UniRAG - Main Stylesheet
+   ========================================= */
+
+/* ---------- ROOT VARIABLES ---------- */
+
+:root {
+    --primary: #1769aa;
+    --primary-dark: #10558d;
+    --primary-light: #eaf4fc;
+
+    --navy: #12304a;
+    --text: #263746;
+    --muted: #657786;
+
+    --white: #ffffff;
+    --background: #f7f9fc;
+    --light: #eef4f9;
+    --border: #dce5ed;
+
+    --footer: #102b40;
+
+    --container: 1160px;
+}
+
+
+/* ---------- RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+
+/* ---------- COMMON CONTAINER ---------- */
+
+.container {
+    width: min(92%, var(--container));
+    margin: 0 auto;
+}
+
+
+/* ---------- HEADER ---------- */
+
+header,
+.site-header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    z-index: 100;
+}
+
+.navbar {
+    width: min(92%, var(--container));
+    min-height: 76px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo,
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--navy);
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+.logo img,
+.navbar-brand img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.logo span,
+.navbar-brand span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #34495a;
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+
+/* ---------- BUTTONS ---------- */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 11px 21px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 650;
+
+    border: 1px solid transparent;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--white);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--white);
+    border-color: rgba(255, 255, 255, 0.75);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+
+/* ---------- HERO SECTION ---------- */
+
+.hero {
+    background:
+        linear-gradient(
+            120deg,
+            #123b60 0%,
+            #1769aa 60%,
+            #2384c8 100%
+        );
+
+    color: var(--white);
+    padding: 90px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: min(92%, var(--container));
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-label {
+    display: inline-block;
+
+    padding: 7px 14px;
+    margin-bottom: 22px;
+
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 30px;
+
+    color: #e2f2ff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.hero h1 {
+    max-width: 650px;
+
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    font-weight: 750;
+    letter-spacing: -1.5px;
+
+    margin-bottom: 23px;
+}
+
+.hero p {
+    max-width: 610px;
+
+    color: #e3eff9;
+    font-size: 17px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+
+/* ---------- HERO VISUAL ---------- */
+
+.hero-visual {
+    min-height: 290px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 35px;
+
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 16px;
+
+    backdrop-filter: blur(8px);
+}
+
+.hero-visual > i {
+    font-size: 75px;
+    color: var(--white);
+    margin-bottom: 22px;
+}
+
+.hero-visual h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.hero-visual p {
+    font-size: 15px;
+    margin-bottom: 0;
+    color: #e3eff9;
+}
+
+
+/* ---------- GENERAL SECTIONS ---------- */
+
+.section {
+    padding: 80px 0;
+    background: var(--white);
+}
+
+.section-light {
+    background: var(--background);
+}
+
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+    line-height: 1.3;
+    font-weight: 750;
+    margin-bottom: 13px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ---------- FEATURE GRID ---------- */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* ---------- FEATURE CARDS ---------- */
+
+.feature-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #b5d4eb;
+
+    box-shadow:
+        0 12px 30px rgba(24, 69, 105, 0.09);
+}
+
+.feature-icon {
+    width: 53px;
+    height: 53px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--primary-light);
+    color: var(--primary);
+
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.feature-icon i {
+    font-size: 23px;
+}
+
+.feature-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.feature-card .btn {
+    margin-top: auto;
+}
+
+
+/* ---------- PAGE HERO ---------- */
+
+.page-hero {
+    padding: 65px 0;
+
+    text-align: center;
+
+    background: linear-gradient(
+        120deg,
+        #123b60,
+        #1769aa
+    );
+
+    color: var(--white);
+}
+
+.page-hero h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.page-hero p {
+    max-width: 700px;
+    margin: auto;
+
+    color: #e3eff9;
+    font-size: 16px;
+}
+
+
+/* ---------- DOWNLOAD GRID ---------- */
+
+.download-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.download-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.download-card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.download-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+/* ---------- CONTENT BLOCK ---------- */
+
+.content-block {
+    max-width: 900px;
+    margin: auto;
+}
+
+.content-block h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.content-block h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin: 25px 0 10px;
+}
+
+.content-block p {
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+
+.content-block ul,
+.content-block ol {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.content-block li {
+    color: var(--text);
+    margin-bottom: 9px;
+}
+
+
+/* ---------- INFO STRIP ---------- */
+
+.info-strip {
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+
+    padding: 22px 25px;
+    border-radius: 6px;
+
+    margin: 25px 0;
+}
+
+.info-strip p {
+    color: var(--navy);
+    margin: 0;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer,
+.site-footer {
+    background: var(--footer);
+    color: #dce8f1;
+
+    padding: 55px 0 22px;
+}
+
+.footer-content {
+    width: min(92%, var(--container));
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 45px;
+}
+
+.footer-column h3 {
+    color: var(--white);
+    font-size: 17px;
+    margin-bottom: 17px;
+}
+
+.footer-column p {
+    color: #bdcbd7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    color: #bdcbd7;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+    color: var(--white);
+}
+
+.footer-bottom {
+    width: min(92%, var(--container));
+    margin: 35px auto 0;
+
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+
+    text-align: center;
+    color: #aebfcd;
+    font-size: 13px;
+}
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-visual {
+        min-height: 240px;
+    }
+
+    .feature-grid,
+    .download-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 17px 0;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .feature-grid,
+    .download-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================================
+   UNIRAG HEADER - MATCHES navbar.html
+   ========================================= */
+
+.site-header {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #dce5ed;
+    position: relative;
+    z-index: 100;
+}
+
+.header-container {
+    width: min(92%, 1160px);
+    min-height: 76px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Brand */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf4fc;
+    color: #1769aa;
+    border-radius: 9px;
+    font-size: 21px;
+}
+
+.brand-name {
+    color: #12304a;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+/* Navigation */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #34495a;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 27px 0;
+
+    border-bottom: 3px solid transparent;
+    transition: 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #1769aa;
+    border-bottom-color: #1769aa;
+}
+
+/* Mobile Menu Button */
+
+.mobile-menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #12304a;
+    font-size: 23px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+
+/* =========================================
+   UNIRAG FOOTER - MATCHES footer.html
+   ========================================= */
+
+.site-footer {
+    background: #102b40;
+    color: #dce8f1;
+    padding: 55px 0 20px;
+}
+
+.footer-container {
+    width: min(92%, 1160px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 55px;
+}
+
+.footer-brand p {
+    max-width: 350px;
+    margin-top: 18px;
+
+    color: #bdcbd7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-logo .brand-icon {
+    background: rgba(255,255,255,0.12);
+    color: #ffffff;
+}
+
+.footer-logo .brand-name {
+    color: #ffffff;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.footer-links h4 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.footer-links a {
+    color: #bdcbd7;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    width: min(92%, 1160px);
+    margin: 40px auto 0;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: #aebfcd;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   HEADER & FOOTER RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 850px) {
+
+    .header-container {
+        min-height: 70px;
+    }
+
+    .main-nav {
+        gap: 17px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .header-container {
+        min-height: 68px;
+        flex-wrap: wrap;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 5px 0 15px;
+    }
+
+    .main-nav.show {
+        display: flex;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: 11px 5px;
+        border-bottom: none;
+    }
+
+    .nav-link.active {
+        background: #eaf4fc;
+        border-radius: 5px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* =========================================
+   DOWNLOADS PAGE
+   ========================================= */
+
+.download-card {
+    min-height: 280px;
+    align-items: flex-start;
+}
+
+.download-platform-icon {
+    width: 62px;
+    height: 62px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf4fc;
+    color: #1769aa;
+
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.download-platform-icon i {
+    font-size: 31px;
+}
+
+.download-status {
+    display: inline-block;
+    margin-top: auto;
+    padding: 6px 13px;
+
+    background: #fff4df;
+    color: #946000;
+
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.download-information {
+    max-width: 950px;
+    margin: 65px auto 0;
+}
+
+.download-information h2 {
+    color: #12304a;
+    font-size: 27px;
+    margin-bottom: 17px;
+}
+
+.download-information > p {
+    color: #657786;
+    margin-bottom: 13px;
+    line-height: 1.8;
+}
+
+.download-tech-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.download-tech-item {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #dce5ed;
+    border-radius: 9px;
+}
+
+.download-tech-item > i {
+    color: #1769aa;
+    font-size: 27px;
+    width: 35px;
+    text-align: center;
+}
+
+.download-tech-item h3 {
+    color: #12304a;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.download-tech-item p {
+    color: #657786;
+    font-size: 13px;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .download-tech-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .download-information {
+        margin-top: 45px;
+    }
+}
+
+
+/* =========================================
+   ABOUT PAGE
+   ========================================= */
+
+.about-workflow {
+    margin: 25px 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.about-workflow-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #dce5ed;
+    border-radius: 9px;
+
+    transition: 0.2s ease;
+}
+
+.about-workflow-item:hover {
+    border-color: #b5d4eb;
+    box-shadow: 0 6px 20px rgba(24, 69, 105, 0.07);
+}
+
+.about-step {
+    min-width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf4fc;
+    color: #1769aa;
+
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.about-workflow-item h3 {
+    color: #12304a;
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.about-workflow-item p {
+    color: #657786;
+    font-size: 14px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .about-workflow-item {
+        gap: 13px;
+        padding: 16px;
+    }
+}
+
+
+/* =========================================
+   FEATURES PAGE
+   ========================================= */
+
+.feature-detail-section {
+    margin-top: 85px;
+}
+
+.feature-detail-section .section-heading {
+    margin-bottom: 35px;
+}
+
+.feature-process {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.process-step {
+    background: #ffffff;
+    border: 1px solid #dce5ed;
+    border-radius: 9px;
+    padding: 22px 17px;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.process-step:hover {
+    transform: translateY(-4px);
+    border-color: #b5d4eb;
+    box-shadow: 0 8px 22px rgba(24, 69, 105, 0.08);
+}
+
+.process-step span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: #eaf4fc;
+    color: #1769aa;
+
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 750;
+
+    margin-bottom: 15px;
+}
+
+.process-step h3 {
+    color: #12304a;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.process-step p {
+    color: #657786;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .feature-process {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .feature-detail-section {
+        margin-top: 55px;
+    }
+
+    .feature-process {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================
+   DOCUMENTATION PAGE
+   ========================================= */
+
+.docs-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 45px;
+    align-items: start;
+}
+
+/* Sidebar */
+
+.docs-sidebar {
+    position: sticky;
+    top: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 23px 18px;
+    background: #f7f9fc;
+    border: 1px solid #dce5ed;
+    border-radius: 9px;
+}
+
+.docs-sidebar h3 {
+    color: #12304a;
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.docs-sidebar a {
+    color: #536879;
+    font-size: 13px;
+    font-weight: 550;
+
+    padding: 10px 9px;
+    border-radius: 5px;
+
+    transition: 0.2s ease;
+}
+
+.docs-sidebar a:hover {
+    background: #eaf4fc;
+    color: #1769aa;
+}
+
+/* Documentation Content */
+
+.docs-content {
+    min-width: 0;
+}
+
+.docs-section {
+    padding-bottom: 38px;
+    margin-bottom: 38px;
+    border-bottom: 1px solid #dce5ed;
+    scroll-margin-top: 25px;
+}
+
+.docs-section h2 {
+    color: #12304a;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.docs-section h3 {
+    color: #1769aa;
+    font-size: 17px;
+    margin: 24px 0 9px;
+}
+
+.docs-section p,
+.docs-section li {
+    color: #657786;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.docs-section ul,
+.docs-section ol {
+    padding-left: 24px;
+    margin: 15px 0;
+}
+
+.docs-section li {
+    margin-bottom: 8px;
+}
+
+/* Architecture */
+
+.architecture-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.architecture-flow div {
+    width: min(100%, 420px);
+    padding: 14px;
+
+    background: #eaf4fc;
+    border: 1px solid #cfe2f2;
+    border-radius: 7px;
+
+    color: #1769aa;
+    font-size: 14px;
+    font-weight: 650;
+    text-align: center;
+}
+
+.architecture-flow i {
+    color: #1769aa;
+    font-size: 16px;
+}
+
+/* Notes */
+
+.docs-note {
+    padding: 17px 20px;
+    margin: 22px 0;
+
+    background: #eaf4fc;
+    border-left: 4px solid #1769aa;
+    border-radius: 5px;
+
+    color: #34495a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Code Blocks */
+
+.docs-code {
+    background: #102b40;
+    color: #e4eff8;
+
+    padding: 17px 20px;
+    margin: 14px 0 20px;
+
+    border-radius: 7px;
+    overflow-x: auto;
+}
+
+.docs-code code {
+    font-family: Consolas, monospace;
+    font-size: 13px;
+}
+
+/* Technology Table */
+
+.docs-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.docs-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+    background: #ffffff;
+}
+
+.docs-table th,
+.docs-table td {
+    padding: 13px 14px;
+    border: 1px solid #dce5ed;
+    text-align: left;
+    font-size: 13px;
+}
+
+.docs-table th {
+    background: #eaf4fc;
+    color: #12304a;
+    font-weight: 700;
+}
+
+.docs-table td {
+    color: #536879;
+}
+
+.docs-table tr:hover td {
+    background: #f7f9fc;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+    .docs-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .docs-sidebar {
+        position: static;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+    }
+
+    .docs-sidebar h3 {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .docs-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .docs-section h2 {
+        font-size: 22px;
+    }
+
+    .docs-code {
+        padding: 14px;
+    }
+}

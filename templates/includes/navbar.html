@@ -1,0 +1,49 @@
+{% load static %}
+
+<header class="site-header">
+    <div class="header-container">
+
+        <a href="{% url 'home' %}" class="brand">
+            <span class="brand-icon">
+                <i class="fa-solid fa-brain"></i>
+            </span>
+            <span class="brand-name">UniRAG</span>
+        </a>
+
+
+        <nav class="main-nav" id="mainNav">
+
+            <a href="{% url 'home' %}"
+                class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}">
+                Home
+            </a>
+
+            <a href="{% url 'downloads' %}"
+                class="nav-link {% if request.resolver_match.url_name == 'downloads' %}active{% endif %}">
+                Downloads
+            </a>
+
+            <a href="{% url 'about' %}"
+                class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}">
+                About
+            </a>
+
+            <a href="{% url 'features' %}"
+                class="nav-link {% if request.resolver_match.url_name == 'features' %}active{% endif %}">
+                Features
+            </a>
+
+            <a href="{% url 'documentation' %}"
+                class="nav-link {% if request.resolver_match.url_name == 'documentation' %}active{% endif %}">
+                Documentation
+            </a>
+
+        </nav>
+
+
+        <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+</header>

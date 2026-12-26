@@ -1,0 +1,312 @@
+
+{% extends 'base.html' %}
+
+{% block title %}UniRAG - Intelligent Document Assistant{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+
+        <div>
+            <span class="hero-label">
+                Intelligent Document Understanding
+            </span>
+
+            <h1>
+                Your Documents.<br>
+                Your Knowledge.<br>
+                One Intelligent Platform.
+            </h1>
+
+            <p>
+                UniRAG is an AI-powered document intelligence platform
+                built using Retrieval-Augmented Generation (RAG).
+                It enables users to upload documents, retrieve relevant
+                information and generate contextual answers through
+                natural language queries.
+            </p>
+
+            <div class="hero-actions">
+                <a href="{% url 'downloads' %}" class="btn btn-outline">
+                    <i class="fa-solid fa-download"></i>
+                    Explore Downloads
+                </a>
+
+                <a href="{% url 'documentation' %}" class="btn btn-primary"
+                   style="background:white;color:#1769aa;border-color:white;">
+                    Get Started
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Ask. Retrieve. Understand.</h3>
+            <p>
+                Context-aware answers generated using information
+                retrieved from your uploaded documents.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CORE CAPABILITIES -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Explore UniRAG</h2>
+            <p>
+                An integrated approach to document processing,
+                intelligent information retrieval and AI-assisted
+                question answering.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-file-arrow-up"></i>
+                </div>
+                <h3>Document Processing</h3>
+                <p>
+                    Upload documents and extract their textual content.
+                    The extracted information is prepared and divided
+                    into manageable sections for further processing.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <h3>Semantic Retrieval</h3>
+                <p>
+                    Convert document content into vector embeddings
+                    and retrieve relevant information based on the
+                    semantic meaning of user queries.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h3>Contextual AI Responses</h3>
+                <p>
+                    Provide retrieved document context to a language
+                    model to generate relevant, meaningful and
+                    context-aware responses.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PLATFORM INFORMATION -->
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Discover the UniRAG Platform</h2>
+            <p>
+                Explore the project, understand its capabilities
+                and find the resources required to get started.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-circle-info"></i>
+                </div>
+                <h3>About UniRAG</h3>
+                <p>
+                    Learn about the project's objectives, system
+                    architecture and the problem it aims to solve
+                    through intelligent document interaction.
+                </p>
+                <a href="{% url 'about' %}" class="btn btn-primary">
+                    Learn More
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3>Project Features</h3>
+                <p>
+                    Discover document management, text extraction,
+                    semantic search, vector embeddings and
+                    AI-assisted question answering.
+                </p>
+                <a href="{% url 'features' %}" class="btn btn-primary">
+                    Explore Features
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h3>Documentation</h3>
+                <p>
+                    Access project documentation covering
+                    installation, configuration, system requirements
+                    and application usage.
+                </p>
+                <a href="{% url 'documentation' %}" class="btn btn-primary">
+                    Read Documentation
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- RAG WORKFLOW -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>How UniRAG Works</h2>
+            <p>
+                UniRAG follows a Retrieval-Augmented Generation
+                workflow to transform document content into
+                useful, searchable knowledge.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                </div>
+                <h3>01. Upload</h3>
+                <p>
+                    Users upload their documents to the platform
+                    for processing.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+                <h3>02. Extract & Process</h3>
+                <p>
+                    Document text is extracted, cleaned and
+                    divided into smaller chunks.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-vector-square"></i>
+                </div>
+                <h3>03. Generate Embeddings</h3>
+                <p>
+                    Text chunks are converted into numerical
+                    vector representations.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+                <h3>04. Retrieve Context</h3>
+                <p>
+                    Relevant document sections are retrieved
+                    according to the user's query.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3>05. Generate Answers</h3>
+                <p>
+                    Retrieved context is used by the language
+                    model to generate a contextual response.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- TECHNOLOGY OVERVIEW -->
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Built with Modern Technologies</h2>
+            <p>
+                UniRAG brings together web development,
+                natural language processing, vector embeddings
+                and large language models.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-brands fa-python"></i>
+                </div>
+                <h3>Python & Django</h3>
+                <p>
+                    Python powers the backend logic and AI pipeline,
+                    while Django provides the web application
+                    framework and application management.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <h3>Embedding Models</h3>
+                <p>
+                    Sentence Transformers and BAAI/bge-m3
+                    generate vector representations for
+                    semantic document retrieval.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3>Large Language Models</h3>
+                <p>
+                    Ollama provides local model serving,
+                    enabling language models to generate
+                    responses using retrieved context.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

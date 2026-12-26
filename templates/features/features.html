@@ -1,0 +1,209 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Features - UniRAG{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <h1>UniRAG Features</h1>
+        <p>
+            Discover the core capabilities that make document
+            processing, semantic retrieval and AI-powered
+            question answering possible.
+        </p>
+    </div>
+</section>
+
+
+<!-- FEATURE INTRODUCTION -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Core Capabilities</h2>
+            <p>
+                UniRAG combines document processing and
+                Retrieval-Augmented Generation to help users
+                retrieve information and interact with documents.
+            </p>
+        </div>
+
+
+        <!-- FEATURE CARDS -->
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-file-arrow-up"></i>
+                </div>
+
+                <h3>Document Upload</h3>
+
+                <p>
+                    Upload supported documents through the
+                    application interface. Uploaded files
+                    become the input for the document
+                    processing pipeline.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+
+                <h3>Text Extraction</h3>
+
+                <p>
+                    Extract textual content from documents
+                    and prepare the information for subsequent
+                    processing and retrieval operations.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-scissors"></i>
+                </div>
+
+                <h3>Text Chunking</h3>
+
+                <p>
+                    Divide extracted document content into
+                    smaller sections. These chunks make
+                    document information easier to process
+                    and retrieve.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-vector-square"></i>
+                </div>
+
+                <h3>Embedding Generation</h3>
+
+                <p>
+                    Use Sentence Transformers with the
+                    BAAI/bge-m3 embedding model to convert
+                    text into numerical vector representations.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+
+                <h3>Semantic Search</h3>
+
+                <p>
+                    Represent queries as embeddings and
+                    identify relevant document information
+                    based on semantic similarity.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <h3>AI Question Answering</h3>
+
+                <p>
+                    Provide retrieved document context
+                    to a language model to generate
+                    relevant and contextual answers.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-server"></i>
+                </div>
+
+                <h3>Local AI Runtime</h3>
+
+                <p>
+                    Integrate Ollama as the local runtime
+                    for serving language models used
+                    in the answer-generation process.
+                </p>
+            </div>
+
+
+        </div>
+
+
+        <!-- WORKFLOW SECTION -->
+        <div class="feature-detail-section">
+
+            <div class="section-heading">
+                <h2>How These Features Work Together</h2>
+                <p>
+                    Each capability contributes to the
+                    Retrieval-Augmented Generation pipeline.
+                </p>
+            </div>
+
+            <div class="feature-process">
+
+                <div class="process-step">
+                    <span>01</span>
+                    <h3>Upload</h3>
+                    <p>Provide documents to the application.</p>
+                </div>
+
+                <div class="process-step">
+                    <span>02</span>
+                    <h3>Process</h3>
+                    <p>Extract text and create smaller chunks.</p>
+                </div>
+
+                <div class="process-step">
+                    <span>03</span>
+                    <h3>Embed</h3>
+                    <p>Generate vector representations.</p>
+                </div>
+
+                <div class="process-step">
+                    <span>04</span>
+                    <h3>Retrieve</h3>
+                    <p>Find relevant information for a query.</p>
+                </div>
+
+                <div class="process-step">
+                    <span>05</span>
+                    <h3>Generate</h3>
+                    <p>Produce an answer using retrieved context.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- NOTE -->
+        <div class="info-strip" style="margin-top:45px;">
+            <p>
+                <strong>Note:</strong>
+                Feature availability depends on the configured
+                application components, supported documents
+                and language models.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
